@@ -11,7 +11,7 @@ Internal changes:
 * Diagnosed lingering instability as an actual hardware issue with executing AVX instructions on my system: [#20](https://github.com/MaulingMonkey/thindx-xaudio2/issues/20)
 
 Other:
-* Introduced [`examples/play-wav.rs`](https://github.com/MaulingMonkey/thindx-xaudio2/blob/master/crates/thindx-xaudio2/examples/play-wav.rs)
+* Introduced [`examples/play-wav.rs`](https://github.com/MaulingMonkey/thindx-xaudio2/blob/2022-10-10/crates/thindx-xaudio2/examples/play-wav.rs)
 
 ## 2022-10-07
 \[[docs](https://docs.rs/thindx-xaudio2/0.0.0-2022-10-07/), [milestone](https://github.com/MaulingMonkey/thindx-xaudio2/milestone/1?closed=1), [diff](https://github.com/MaulingMonkey/thindx-xaudio2/compare/930004080ae03f17efb731c981dae9965f6c0720...2022-10-07)\]
