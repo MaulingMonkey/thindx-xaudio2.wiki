@@ -1,3 +1,12 @@
+## 2022-11-19
+\[[docs](https://docs.rs/thindx-xaudio2/0.0.0-2022-11-19/),
+[milestone](https://github.com/MaulingMonkey/thindx-xaudio2/milestone/3?closed=1),
+[diff](https://github.com/MaulingMonkey/thindx-xaudio2/compare/2022-10-10...2022-11-19)\]
+
+Internal changes:
+* Avoid `eprint!` when catching panics, as it can panic, which is theoretically UB in the xaudio2 threads.
+* Internal simplifications
+
 ## 2022-10-10
 \[[docs](https://docs.rs/thindx-xaudio2/0.0.0-2022-10-10/),
 [milestone](https://github.com/MaulingMonkey/thindx-xaudio2/milestone/2?closed=1),
