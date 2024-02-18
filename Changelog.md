@@ -1,3 +1,9 @@
+## 2023-04-17
+\[[docs](https://docs.rs/thindx-xaudio2/0.0.0-2023-04-17/),
+~~milestone~~,
+[diff](https://github.com/MaulingMonkey/thindx-xaudio2/compare/2022-11-19...2023-04-17)\]
+`thindx-xaudio2` only: Re-export <code>[xaudio2](https://docs.rs/thindx-xaudio2/0.0.0-2023-04-17/thindx_xaudio2/xaudio2_9/xaudio2/)::[HResult{,Error}](https://docs.rs/thindx-xaudio2/0.0.0-2023-04-17/thindx_xaudio2/xaudio2_9/xaudio2/#reexports)</code>
+
 ## 2022-11-19
 \[[docs](https://docs.rs/thindx-xaudio2/0.0.0-2022-11-19/),
 [milestone](https://github.com/MaulingMonkey/thindx-xaudio2/milestone/3?closed=1),
